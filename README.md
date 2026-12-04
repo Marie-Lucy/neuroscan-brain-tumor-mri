@@ -1,5 +1,5 @@
 # NeuroScan — Clasificación de Tumores Cerebrales en Resonancias Magnéticas (MRI)
-
+**Demo en vivo:** [Abrir aplicación web (NeuroScan MRI)](https://neuroscan-brain-mri.streamlit.app/)
 Proyecto de visión por computadora y aprendizaje profundo (*Deep Learning*) para clasificar imágenes de resonancias magnéticas cerebrales en cuatro categorías clínicas (**Glioma**, **Meningioma**, **Tumor pituitario** y **Sin tumor**), con explicabilidad visual mediante **Grad-CAM** e interfaz web interactiva en **Streamlit**.
 
 > **Aviso médico:** Este proyecto fue desarrollado exclusivamente con fines educativos y de investigación. No sustituye el criterio ni el diagnóstico de un médico especialista.
