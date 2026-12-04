@@ -737,7 +737,7 @@ def cargar_modelo(ruta_modelo: str):
 
 
 def obtener_ejemplos_por_clase():
-    base = Path("data/Testing")
+    base = Path("data/Testing") if Path("data/Testing").exists() else Path("ejemplos")
     ejemplos = {}
     if not base.exists():
         return ejemplos
