@@ -8,7 +8,7 @@ Proyecto de visión por computadora y aprendizaje profundo (*Deep Learning*) par
 
 ## Dataset
 
-- **Fuente:** [Brain Tumor MRI Dataset (Kaggle)](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset) de Masoud Nickparvar (agrega y limpia imágenes de *Figshare*, *SARTAJ* y *Br35H*).
+- **Fuente:** [Brain Tumor MRI Dataset (Kaggle)](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset) de Masoud Nickparvar .
 - **Clases (4):** `glioma`, `meningioma`, `notumor`, `pituitary`.
 - **Conjunto de prueba (`Testing`):** 1,600 imágenes balanceadas (400 por clase).
 
